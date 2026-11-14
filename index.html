@@ -44,7 +44,7 @@
 <header>
   <div class="inner">
     <h1>Cutwise Unfold &mdash; プライバシーポリシー / Privacy Policy</h1>
-    <div class="sub">最終更新 / Last updated: 2026-08-22</div>
+    <div class="sub">最終更新 / Last updated: 2026-11-14</div>
   </div>
 </header>
 
@@ -60,8 +60,9 @@ Cutwise Unfold（以下「本アプリ」）は、G-Works が提供する Window
 </p>
 
 <div class="note">
-<strong>本アプリはインターネット通信を一切行いません。</strong>
-利用者の情報を収集・送信することはなく、外部のサーバーへ接続することもありません。
+<strong>本アプリ自身はインターネット通信を行いません。</strong>
+利用者の情報を収集・送信することはなく、自前のサーバーへ接続することもありません
+（Microsoft Store のライセンスの確認と、利用者が選んだときだけ開く Store のページ・製品サイトについては 4. を参照）。
 </div>
 
 <h3>1. 収集する情報</h3>
@@ -85,14 +86,30 @@ Cutwise Unfold（以下「本アプリ」）は、G-Works が提供する Window
 
 <h3>3. 利用者が開くファイル</h3>
 <p>
-本アプリは展開図を寸法から計算するツールで、<strong>外部のファイルを読み込む機能を持ちません</strong>。
-図面や部品データを取り込むことはありません。
+本アプリは展開図を寸法から計算するツールです。開くファイルは、利用者が Windows の［開く］の画面で選んだ
+本アプリ自身の案件ファイル（<code>.cwshape</code>）だけで、図面や部品データを取り込む機能は持ちません。
 </p>
 
 <h3>4. ネットワーク・オンラインサービス</h3>
 <p>
 本アプリはネットワーク通信機能を持ちません。パッケージが要求する機能も
-<code>runFullTrust</code>（Win32 デスクトップ アプリに必須）のみです。
+<code>runFullTrust</code>（Win32 デスクトップ アプリに必須）のみです。次の 3 つは、いずれも Windows・
+Microsoft Store・利用者のブラウザーが行うもので、本アプリから利用者の情報を送ることはありません。
+</p>
+<ul>
+  <li><strong>ライセンスの確認</strong>（1.7 から）: Microsoft Store から入れたときだけ、起動後に一度、
+      Windows の Store サービスが持っている本アプリ自身のライセンス（試用版かどうか・残り日数）を読みます。
+      購入の画面は Microsoft Store が表示します。</li>
+  <li><strong>［ヘルプ］→［Cutwise シリーズのアプリ］</strong>（1.8 から）: 選んだときだけ、姉妹アプリ
+      （Cutwise Steel・1D・2D・Coil）の Microsoft Store のページを Store アプリ（開けなければブラウザー）で開きます。
+      どこから見に来たかを Microsoft Store の集計で数えるため、開く先の URL に <code>cid=unfoldapp</code> という目印を付けます。
+      目印はこのアプリから来たことを示すだけで、利用者を特定する情報は含みません。</li>
+  <li><strong>［ヘルプ］→［G-Works のサイト］</strong>（1.8 から）: 選んだときだけ、G-Works の製品サイト
+      （<code>https://gworks-site.g-works-902.workers.dev/</code>）を既定のブラウザーで開きます。</li>
+</ul>
+<p>
+これらのページを表示したあとの扱いは、Microsoft およびサイトのプライバシーに関する方針によります。
+起動時に勧めたり、自動で開いたりすることはありません。
 </p>
 
 <h3>5. 第三者への提供</h3>
@@ -114,7 +131,7 @@ Cutwise Unfold（以下「本アプリ」）は、G-Works が提供する Window
 
 <h3>8. セキュリティ</h3>
 <p>
-本アプリは情報を送信しないため、通信経路上の漏えいは発生しません。
+本アプリ自身は情報を送信しないため、本アプリによる通信経路上の漏えいは発生しません。
 端末内のファイルの保護は、Windows のアクセス権と利用者の管理に依ります。
 </p>
 
@@ -144,9 +161,10 @@ This policy explains how the App handles your information.
 </p>
 
 <div class="note">
-<strong>The App makes no network connections at all.</strong>
+<strong>The App itself makes no network connections.</strong>
 It does not collect or transmit any information about you, and it never contacts
-an external server.
+a server of its own (see section 4 for the Microsoft Store licence check and for
+the Store pages and website it opens only when you choose them).
 </div>
 
 <h3>1. Information we collect</h3>
@@ -172,15 +190,37 @@ an external server.
 
 <h3>3. Files you open</h3>
 <p>
-The App calculates flat patterns from dimensions you type and
-<strong>has no feature for opening external files</strong>. It never imports
-drawings or part data.
+The App calculates flat patterns from dimensions you type. The only files it opens
+are its own job files (<code>.cwshape</code>) that you pick in the standard Windows
+open dialog; it has no feature for importing drawings or part data.
 </p>
 
 <h3>4. Network and online services</h3>
 <p>
 The App has no networking features. The only capability the package declares is
-<code>runFullTrust</code>, which is required for Win32 desktop applications.
+<code>runFullTrust</code>, which is required for Win32 desktop applications. The
+three items below are handled by Windows, the Microsoft Store or your browser; the
+App sends no information about you.
+</p>
+<ul>
+  <li><strong>Licence check</strong> (since 1.7): only when installed from the
+      Microsoft Store, the App reads its own licence (whether it is a trial and how
+      many days are left) once after start-up from the Windows Store service. The
+      purchase dialog is shown by the Microsoft Store.</li>
+  <li><strong>Help &gt; Cutwise series apps</strong> (since 1.8): only when you
+      choose it, the Microsoft Store page of a sister app (Cutwise Steel, 1D, 2D or
+      Coil) opens in the Store app (or your browser if the Store app cannot open it).
+      The address carries the tag <code>cid=unfoldapp</code> so that the Microsoft
+      Store statistics can count visits coming from this app. The tag only says where
+      the visit came from; it contains nothing that identifies you.</li>
+  <li><strong>Help &gt; G-Works website</strong> (since 1.8): only when you choose
+      it, the G-Works product website
+      (<code>https://gworks-site.g-works-902.workers.dev/</code>) opens in your default
+      browser.</li>
+</ul>
+<p>
+Once those pages are shown, they are governed by the privacy policies of Microsoft
+and of the website. The App never suggests them at start-up or opens them by itself.
 </p>
 
 <h3>5. Sharing with third parties</h3>
@@ -202,7 +242,7 @@ Uninstalling the App leaves the files you saved untouched.
 
 <h3>8. Security</h3>
 <p>
-Because the App transmits nothing, there is no data in transit to protect.
+Because the App itself transmits nothing, there is no data in transit from the App to protect.
 Protection of files on your device relies on Windows access control and your
 own management.
 </p>
