@@ -44,7 +44,7 @@
 <header>
   <div class="inner">
     <h1>Cutwise Unfold &mdash; プライバシーポリシー / Privacy Policy</h1>
-    <div class="sub">最終更新 / Last updated: 2026-11-14</div>
+    <div class="sub">最終更新 / Last updated: 2026-12-02</div>
   </div>
 </header>
 
@@ -88,6 +88,14 @@ Cutwise Unfold（以下「本アプリ」）は、G-Works が提供する Window
 <p>
 本アプリは展開図を寸法から計算するツールです。開くファイルは、利用者が Windows の［開く］の画面で選んだ
 本アプリ自身の案件ファイル（<code>.cwshape</code>）だけで、図面や部品データを取り込む機能は持ちません。
+</p>
+
+<h3>3b. AI 連携（MCP）</h3>
+<p>
+本アプリには、AI アシスタント（Claude Desktop など）から展開図の計算などを使うための補助プログラム（cutwise-unfold-mcp.exe）が含まれます。このプログラムは、利用者が自分で AI アシスタントに登録したときだけ、その AI アシスタントによって同じパソコンの中で起動されます。このプログラム自身はインターネットに接続せず、G-Works を含む外部に何も送信しません。
+</p>
+<p>
+このプログラムは、AI アシスタントが渡した入力（形状・寸法・寸法基準・板厚・材質・数量・継ぎ代・kg 単価・定尺・ファイル名など）で計算し、その結果を同じパソコンの中でその AI アシスタントに返します。計算を画面と同じにするため、本アプリがローカルに保存した設定（表示言語・寸法基準・板厚・材質・数量・定尺・材質ごとの kg 単価・DXF の寸法と円弧の設定）を<strong>読み取ります</strong>（書き換えません）。利用者が AI アシスタントを通じて頼んだときだけ、Cutwise Nest 用の案件ファイル（.cwshape）と展開図（DXF）を <code>ドキュメント\Cutwise Unfold</code> に書き出します。そのため、AI アシスタントへ返す結果には、利用者が登録した kg 単価や画面の設定の値、書き出したファイルの場所が含まれることがあります。<strong>AI アシスタントは、利用者とのやり取りや受け取った結果をその提供元（Claude の場合は Anthropic）のサーバーへ送ることがあり、その情報はその提供元の定めに従って扱われます。</strong>G-Works はその情報を受け取りません。AI アシスタントに何を渡すかは、利用者（会社）の判断によります。
 </p>
 
 <h3>4. ネットワーク・オンラインサービス</h3>
@@ -193,6 +201,14 @@ the Store pages and website it opens only when you choose them).
 The App calculates flat patterns from dimensions you type. The only files it opens
 are its own job files (<code>.cwshape</code>) that you pick in the standard Windows
 open dialog; it has no feature for importing drawings or part data.
+</p>
+
+<h3>3b. AI connection (MCP)</h3>
+<p>
+The App includes a helper program (cutwise-unfold-mcp.exe) that lets AI assistants such as Claude Desktop calculate flat patterns and related values. It runs only when you register it in an AI assistant yourself, started by that assistant on the same PC. The helper itself does not connect to the internet and sends nothing to anyone, G-Works included.
+</p>
+<p>
+The helper calculates with the input the AI assistant passes in (shape, dimensions, dimension basis, thickness, material, quantity, allowances, price per kg, stock sheet, file name ...) and returns the result to that assistant on the same PC. To calculate exactly as the App does, it <strong>reads</strong> (never changes) the settings the App stores locally (language, dimension basis, thickness, material, quantity, stock sheet, prices per kg, DXF dimension and arc options). Only when you ask through the AI assistant, it writes job files for Cutwise Nest (.cwshape) and a flat-pattern DXF into <code>Documents\Cutwise Unfold</code>. The results returned to the AI assistant may therefore include the prices you stored, values from the App's settings and the location of the files written. <strong>The AI assistant may send your conversation and the results it receives to its provider's servers (Anthropic for Claude), where they are handled under that provider's terms.</strong> G-Works receives none of it. What to give an AI assistant is your (your company's) decision.
 </p>
 
 <h3>4. Network and online services</h3>
